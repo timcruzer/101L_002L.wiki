@@ -1,2 +1,2 @@
 # Testing Home Page
-![](https://lh3.googleusercontent.com/DJiziwkYyo8WpqkxF5n9kkzWYBJ592f1KxMZ_OlWkqOkQDTv-ObYhUOSFIgoh58TI4k-OQ=s170)
+![](https://cdn.discordapp.com/attachments/764210630184927262/889695599740469289/practice_github.png)
